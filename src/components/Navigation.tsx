@@ -44,7 +44,7 @@ const Navigation = () => {
               onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
               className="text-xl font-bold text-gradient cursor-pointer"
             >
-              Nigel.dev
+              Nigel Panashe Mashari
             </a>
           </div>
 

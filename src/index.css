@@ -39,9 +39,9 @@ All colors MUST be HSL.
     --radius: 0.75rem;
 
     /* Portfolio specific colors */
-    --hero-gradient: linear-gradient(135deg, 185 100% 42%, 264 83% 65%);
-    --card-gradient: linear-gradient(135deg, 240 4% 8%, 240 4% 12%);
-    --text-gradient: linear-gradient(135deg, 185 100% 42%, 264 83% 65%);
+    --hero-gradient: linear-gradient(135deg, hsl(185, 100%, 42%), hsl(264, 83%, 65%));
+    --card-gradient: linear-gradient(135deg, hsl(240, 4%, 8%), hsl(240, 4%, 12%));
+    --text-gradient: linear-gradient(135deg, hsl(185, 100%, 42%), hsl(264, 83%, 65%));
     --glow: 0 0 40px hsl(185 100% 42% / 0.3);
     --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 

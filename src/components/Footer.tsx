@@ -9,7 +9,7 @@ const Footer = () => {
         <div className="grid md:grid-cols-3 gap-8">
           {/* Brand Section */}
           <div className="space-y-4">
-            <h3 className="text-xl font-bold text-gradient">Nigel Panashe Mashri</h3>
+            <h3 className="text-xl font-bold text-gradient">Nigel Panashe Mashari</h3>
             <p className="text-muted-foreground text-sm leading-relaxed">
               Full Stack Developer passionate about creating innovative solutions that solve real-world problems.
             </p>
@@ -75,7 +75,7 @@ const Footer = () => {
         {/* Bottom Section */}
         <div className="mt-8 pt-8 border-t border-primary/20 text-center">
           <p className="text-muted-foreground text-sm flex items-center justify-center gap-1">
-            © {currentYear} Nigel Panashe Mashri. Made with 
+            © {currentYear} Nigel Panashe Mashari. Made with 
             <Heart className="h-4 w-4 text-red-500 fill-current" />
             using React & TypeScript
           </p>
