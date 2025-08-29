@@ -77,7 +77,7 @@ const Footer = () => {
           <p className="text-muted-foreground text-sm flex items-center justify-center gap-1">
             © {currentYear} Nigel Panashe Mashari. Made with 
             <Heart className="h-4 w-4 text-red-500 fill-current" />
-            using React & TypeScript
+            using React & TypeScript.
           </p>
         </div>
       </div>
